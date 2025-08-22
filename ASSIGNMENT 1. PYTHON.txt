@@ -1,0 +1,54 @@
+#UEB0601623   BAN-LAARY DIVINE DANAN
+
+# a. Create variables of different types
+my_int = 10
+my_float = 3.14
+my_string = "Hello"
+my_bool = True
+
+
+print(type(numbers))
+print(type(charger))
+print(type(banana))
+print(type(bowl))
+
+#Task 2
+x = 19.99
+y = int(x)
+print(x, type(x))
+
+
+y = 50
+y = str(y)
+print(y, type(y))
+
+
+z= "50"
+z = float(z)
+print(z, type(z))
+
+#Task 3
+first_name = input("Divine")
+last_name = input("Danan")
+print("Hello,", first_name, last_name + "!")
+
+#Task 4
+age = 20
+age = str(age)
+print("You are " + str(age) + " years old.")
+
+# Because Python cannot concatenate a string and an integer.
+
+#Task 5
+
+favourite word = input("concatenate ")
+
+#times = int(input("234 "))
+
+#print((favorite word + "234 ") * times)
+
+#Task 5
+a. print("Hello          → C. SyntaxError
+b. int("abc")          → A. ValueError
+c. "age" + 10          → B. TypeError
+d. undefined_variable  → D. NameError
